@@ -119,14 +119,14 @@
 
         <article class="paper">
           <div class="paper-header">
-            <span class="paper-title">Policy Learning with Selected Quasi-experimental Data</span>
+            <span class="paper-title">Policy Learning with Quasi-experimental Data</span>
             <span class="badge">Job Market Paper</span>
-            <span class="paper-links">[Draft Available Upon Request]</span>
+            <span class="paper-links">[<a href="assets/JMP_Policy_Learning_with_Quasi_experimental_Data.pdf" target="_blank" rel="noopener">PDF</a>]</span>
           </div>
           <details class="abstract-box" open>
             <summary>Abstract</summary>
             <div class="abstract-body">
-              Many empirical research efforts aim to provide policymakers with optimal treatment assignment rules using quasi-experimental methods, such as the Difference-in-Differences (DiD) approach. When observational data is used, researchers may be concerned that the data is not randomly selected from the target population. In this paper, I discuss how to learn the optimal treatment assignment rules robustly when the bias of the observed sample is upper bounded in the selection sense — that is, for observations with different characteristics in the target population, the ratio of being observed or not observed in the sample is upper bounded by some constant. Different welfare criteria, including utilitarian maximization, maximizing gains, and minimizing regrets, are considered, and the worst-case welfare-maximizing rules are derived. For estimation and inference, I propose estimators based on Conditional Value-at-Risk (CVaR) estimators and provide results for both panel and repeated cross-sectional data structures. Finally, I illustrate the practical application by revisiting a quasi-experiment on tariff reductions between South Africa and Mozambique, demonstrating how to obtain the optimal policy under various welfare criteria while accounting for sample bias.
+              Many empirical studies aim to guide policymaking using quasi-experimental methods like Difference-in-Differences (DiD). When observational data is used, researchers may be concerned that the data is not randomly selected from the target population. In this paper, I discuss how to learn the optimal treatment assignment rules robustly when the bias of the observed sample is upper bounded in the selection sense — that is, for observations with different characteristics in the target population, the ratio of being observed or not observed in the sample is upper bounded by some constant. Several welfare criteria, including utilitarian maximization, maximizing gains, and minimizing regrets, are considered, and the worst-case welfare maximizing rules are derived. For estimation and inference, I propose estimators based on Conditional Value-at-Risk (CVaR) estimators and provide results for both panel and repeated cross-sectional data structures. Finally, I illustrate the practical application by revisiting a quasi-experiment on tariff reductions between South Africa and Mozambique, demonstrating how to obtain the optimal policy under various welfare criteria while accounting for sample bias.
             </div>
           </details>
         </article>
@@ -134,23 +134,25 @@
         <article class="paper">
           <div class="paper-header">
             <span class="paper-title">Sensitivity Analysis for Functional Parallel Trends Assumption</span>
+            <span class="paper-links">[<a href="assets/Sensitivity_Analysis_Functional_Parallel_Trends.pdf" target="_blank" rel="noopener">PDF</a>]</span>
           </div>
           <details class="abstract-box">
             <summary>Abstract</summary>
             <div class="abstract-body">
-              The validity of the Difference-in-Differences (DiD) estimator hinges on the parallel trend assumption, but its necessary functional form is often an arbitrary and unclear choice for researchers. A misspecified functional form can severely bias results. This paper develops a robust inference framework for DiD estimators when the functional parallel trend assumption does not hold exactly, applicable to both panel and repeated cross-section data. Specifically, we assume the functional parallel trend holds only after conditioning on a set of confounders, some of which remain unobserved. We establish the sharp range of the treatment effect by bounding the plausible degree of unobserved confounding using Rosenbaum's &Gamma; sensitivity model. Based on these sharp bounds, we propose a method for conducting sensitivity analysis of DiD treatment effects with respect to the researcher's choice of functional form.
+              The choice of functional form can be important for the parallel trend assumption and the related difference-in-differences estimators. However, the "right" choice is sometimes unclear to the researchers. This paper derives a robust inference framework when the functional parallel trend assumption does not hold exactly when either panel or repeated cross-section data are available. Specifically, I assume the functional parallel trend assumption only holds conditional on some confounders, while some of them remain unobserved. Bounds on the treatment effect are obtained when the plausible degree of unobserved confounding is bounded by Rosenbaum's "&Gamma; sensitivity model" restriction; these bounds are sharp under additional compatibility conditions. Using these sharp bounds, I propose a method for conducting sensitivity analysis of treatment effects with respect to the choice of functional forms in the functional parallel trends assumption.
             </div>
           </details>
         </article>
 
         <article class="paper">
           <div class="paper-header">
-            <span class="paper-title">Moment Selection and Inference in Misspecified Moment Inequality Model</span>
+            <span class="paper-title">Moment Selection and Inference in Misspecified Moment Inequality Models</span>
+            <span class="paper-links">[<a href="assets/Moment_Selection_Misspecified_Inequality_Models.pdf" target="_blank" rel="noopener">PDF</a>]</span>
           </div>
           <details class="abstract-box">
             <summary>Abstract</summary>
             <div class="abstract-body">
-              This paper studies moment selection and statistical inference in moment inequality models when candidate moment restrictions may be mutually incompatible or misspecified relative to the data distribution. It investigates two selection targets—the largest data-compatible collection of inequalities via model selection criteria with downward/upward testing, and the union of identified sets under minimum data-consistent relaxations—together with valid generalized moment selection bootstrap confidence regions. The framework is illustrated using an empirical application to the JTPA job-training experiment evaluating adaptive monotone instrumental variable plateau restrictions.
+              This paper studies moment selection and estimation in moment inequality models whose maintained restrictions are incompatible with the distribution of observed data. I consider two approaches: retaining a compatible collection with the largest number of moments, and retaining all inclusion-maximal compatible collections of assumption blocks. The latter defines a union of identified sets over minimum data-consistent relaxations. Under regularity conditions, I establish consistency of an estimator of this union for a fixed data distribution. A structural interpretation of the resulting sets requires additional identifying restrictions. Using data from the National Job Training Partnership Act (JTPA) study, I test an adaptive version of the monotone instrumental variable (MIV) assumption introduced by Manski and Pepper (2000), following the Adaptive Monotone IV formulation of Li, K&eacute;dagni, and Mourifi&eacute; (2024).
             </div>
           </details>
         </article>
